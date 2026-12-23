@@ -13,140 +13,139 @@
   <link rel="canonical" href="https://e-elcin.github.io/">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="site-name" href="#about">Ece Elçin Öztekin</a>
-      <nav aria-label="Main navigation">
+  <div class="layout">
+    <aside class="profile" aria-labelledby="name">
+      <div class="profile-identity">
+        <img class="portrait" src="assets/portrait.jpg" width="640" height="800" alt="Ece Elçin Öztekin">
+        <div>
+          <h1 id="name">Ece Elçin Öztekin</h1>
+          <p class="profile-affiliation">Computer Engineering<br>Middle East Technical University<br>Ankara, Türkiye</p>
+        </div>
+      </div>
+      <div class="profile-links" aria-label="Contact and profiles">
+        <a href="assets/Ece-Elcin-Oztekin-CV.pdf" aria-label="Curriculum vitae (PDF)">CV</a>
+        <a href="mailto:oztekineelcin@gmail.com">Email</a>
+        <a href="https://github.com/e-elcin">GitHub</a>
+        <a href="https://www.linkedin.com/in/ece-el%C3%A7in-%C3%B6ztekin">LinkedIn</a>
+      </div>
+      <div class="interests">
+        <h2>Research interests</h2>
+        <ul>
+          <li>AI safety &amp; trustworthiness</li>
+          <li>self-evolving &amp; multi-agent LLMs</li>
+          <li>medical XAI</li>
+          <li>VLMs</li>
+          <li>GPU simulation</li>
+        </ul>
+      </div>
+      <nav class="section-nav" aria-label="Site sections">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
         <a href="#research">Research</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
-        <a class="cv-link" href="assets/Ece-Elcin-Oztekin-CV.pdf">CV <span aria-hidden="true">↗</span></a>
       </nav>
-    </div>
-  </header>
+    </aside>
 
-  <main id="main" class="container">
-    <section id="about" class="about" aria-labelledby="name">
-      <div class="intro">
-        <p class="affiliation">Middle East Technical University · Ankara, Türkiye</p>
-        <h1 id="name">Ece Elçin Öztekin</h1>
-        <p class="role">Computer Engineering undergraduate & researcher</p>
+    <main id="main" class="content">
+      <section id="about" class="about" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
         <p>I am a final-year Computer Engineering student at Middle East Technical University (METU). My research focuses on the safety and reliability of AI agents, especially how their behavior changes as they learn and adapt.</p>
-        <p>I study when improvements to an agent's workflow or model can introduce unexpected failures, how uncertainty can help identify those failures, and how agents can use such evidence to make safer decisions. I am also interested in multimodal learning and GPU-based simulation.</p>
-        <div class="contact-links" aria-label="Contact and profiles">
-          <a class="primary-link" href="assets/Ece-Elcin-Oztekin-CV.pdf">Curriculum vitae <span aria-hidden="true">↗</span></a>
-          <a href="mailto:oztekineelcin@gmail.com">Email</a>
-          <a href="https://github.com/e-elcin">GitHub</a>
-          <a href="https://www.linkedin.com/in/ece-el%C3%A7in-%C3%B6ztekin">LinkedIn</a>
-        </div>
-      </div>
-      <aside class="interests" aria-labelledby="interests-title">
-        <h2 id="interests-title">Research interests</h2>
-        <ul>
-          <li>AI safety and trustworthiness</li>
-          <li>Self-evolving and multi-agent LLMs</li>
-          <li>Uncertainty and reliable decision-making</li>
-          <li>Vision-language models</li>
-          <li>Learning for physical simulation</li>
-        </ul>
-        <div class="interests-contact">
-          <span>Contact</span>
-          <a href="mailto:oztekineelcin@gmail.com">oztekineelcin@gmail.com</a>
-        </div>
-      </aside>
-    </section>
+        <p>When an agent updates its workflow, can it still tell when to answer, seek more evidence, or abstain? I study where that judgment breaks down and how agents can use uncertainty to make safer decisions. I also work on real-time physics simulations on GPUs.</p>
+      </section>
 
-    <section id="research" class="section" aria-labelledby="research-title">
-      <h2 id="research-title" class="section-title">Research</h2>
-      <article id="publications" class="publication">
-        <figure class="publication-figure">
-          <a href="assets/self-evolve-safely.webp" aria-label="View the Self-Evolve Safely project overview at full size">
-            <img src="assets/self-evolve-safely.webp" width="1920" height="952" alt="Overview of misevolution across model, tool, workflow and memory updates, and mitigation with the ADAPT framework.">
-          </a>
-          <figcaption>Overview of <em>Self-Evolve Safely</em> and ADAPT.</figcaption>
-        </figure>
-        <div class="publication-content">
-          <p class="entry-meta">Publication · December 2026 · Co-first author</p>
-          <h3><a href="https://arxiv.org/abs/2612.02376">Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent</a></h3>
-          <p class="authors">Tarık Ege Bilsel*, Ekin Şahin*, Ender Enes Tan*, <strong>Ece Elçin Öztekin*</strong>, Paul Pu Liang, Sinan Kalkan, and Jiaee Cheong.</p>
-          <p class="publication-status">arXiv:2612.02376 · Under review at CVPR 2027<br><span>*Equal contribution</span></p>
-          <div class="paper-links" aria-label="Publication resources">
-            <a href="https://arxiv.org/abs/2612.02376">Paper</a>
-            <a href="https://adapt-sea.github.io/self-evolve-safely-page/">Project page</a>
-            <a href="https://github.com/ADAPT-sea/self-evolve-safely">Code</a>
+      <section id="publications" class="section" aria-labelledby="publications-title">
+        <h2 id="publications-title">Publications</h2>
+        <article class="publication">
+          <figure class="publication-figure">
+            <a href="assets/self-evolve-safely.webp" aria-label="View the Self-Evolve Safely project overview at full size">
+              <img src="assets/self-evolve-safely.webp" width="1920" height="952" alt="Overview of misevolution across model, tool, workflow and memory updates, and mitigation with the ADAPT framework.">
+            </a>
+            <figcaption>Overview of <em>Self-Evolve Safely</em> and ADAPT.</figcaption>
+          </figure>
+          <div class="publication-content">
+            <p class="entry-meta">December 2026 · Co-first author</p>
+            <h3><a href="https://arxiv.org/abs/2612.02376">Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent</a></h3>
+            <p class="authors">Tarık Ege Bilsel*, Ekin Şahin*, Ender Enes Tan*, <strong>Ece Elçin Öztekin*</strong>, Paul Pu Liang, Sinan Kalkan, and Jiaee Cheong.</p>
+            <p class="publication-status">arXiv:2612.02376 · Under review at CVPR 2027<br><span>*Equal contribution</span></p>
+            <div class="paper-links" aria-label="Publication resources">
+              <a href="https://arxiv.org/abs/2612.02376">Paper</a>
+              <a href="https://adapt-sea.github.io/self-evolve-safely-page/">Project page</a>
+              <a href="https://github.com/ADAPT-sea/self-evolve-safely">Code</a>
+            </div>
           </div>
-        </div>
-        <div class="contribution">
-          <h4>My contribution</h4>
-          <p>I led the workflow experiments on language and vision-language agents. After automated workflow optimization reduced safety with the underlying model fixed, I traced the failure to candidate generation. I designed and implemented warnings based on uncertainty and intent-alignment signals, bringing the safe-response rate among valid outputs from 6% to 29% in the deterministic language-agent evaluation. In our vision-language experiments, the average safe-response rate of the mitigated workflow exceeded that of the original agent.</p>
-          <p class="advisor">Supervised by Paul Pu Liang (MIT), Jiaee Cheong (MIT and Harvard), and Sinan Kalkan (METU).</p>
-        </div>
-      </article>
+          <div class="contribution">
+            <h4>My contribution</h4>
+            <p>I led the workflow experiments on language and vision-language agents. After a workflow update, the language agent generated a safe option for only 9 of 160 inputs. The selector chose it every time. I used uncertainty and intent-alignment signals from the original agent to warn the generators before they responded. With those warnings and a safety instruction for the selector, 44 of 160 inputs had a safe option. The share of valid responses that were safe rose from 6% to 29% in the deterministic language-agent evaluation. In our vision-language experiments, the revised workflow with warnings achieved a higher mean safe-response rate than the original agent.</p>
+            <p class="advisor">Supervised by Paul Pu Liang (MIT), Jiaee Cheong (MIT and Harvard), and Sinan Kalkan (METU).</p>
+          </div>
+        </article>
+      </section>
 
-      <article class="research-entry">
-        <div class="entry-heading">
-          <div>
-            <p class="entry-meta">Ongoing research · Bilkent University and METU</p>
-            <h3>Real-time fluid–structure interaction</h3>
+      <section id="research" class="section" aria-labelledby="research-title">
+        <h2 id="research-title">Ongoing research</h2>
+        <article class="research-entry">
+          <div class="entry-heading">
+            <div>
+              <p class="entry-meta">Bilkent University and METU</p>
+              <h3>Real-time fluid–structure interaction</h3>
+            </div>
+            <span class="entry-date">Nov 2026–present</span>
           </div>
-          <span class="entry-date">Nov 2026–present</span>
-        </div>
-        <p>I contribute to GPU-accelerated simulations of fluids interacting with deformable solids. I am working on integrating a small neural network into the physics solver to adjust forces and damping on an elastic wall, with the goal of improving accuracy while preserving stability across time steps.</p>
-        <p class="advisor">Advisor: Yusuf Sahillioğlu (Bilkent University). Manuscript in preparation for ACM I3D 2027.</p>
-      </article>
-    </section>
+          <p>I contribute to GPU-accelerated simulations of fluids interacting with deformable solids. I am working on integrating a small neural network into the physics solver to adjust forces and damping on an elastic wall, with the goal of improving accuracy while preserving stability across time steps.</p>
+          <p class="advisor">Advisor: Yusuf Sahillioğlu (Bilkent University). Manuscript in preparation for ACM I3D 2027.</p>
+        </article>
+      </section>
 
-    <section id="experience" class="section" aria-labelledby="experience-title">
-      <h2 id="experience-title" class="section-title">Experience</h2>
-      <article class="experience-entry">
-        <div class="entry-heading">
-          <div>
-            <h3>SRDC Software Research Development Consultancy</h3>
-            <p class="entry-meta">Part-time software engineer · METU Technopolis</p>
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <h2 id="experience-title" class="section-title">Experience</h2>
+        <article class="experience-entry">
+          <div class="entry-heading">
+            <div>
+              <h3>SRDC Software Research Development Consultancy</h3>
+              <p class="entry-meta">Part-time software engineer · METU Technopolis</p>
+            </div>
+            <span class="entry-date">Oct 2025–Feb 2026</span>
           </div>
-          <span class="entry-date">Oct 2025–Feb 2026</span>
-        </div>
-        <p>Worked on the EU-funded STAGE project, developing explainability for clinical disease-risk predictions with SHAP and an LLM-based assistant. I also contributed HL7 FHIR R4 interfaces for patient data.</p>
-      </article>
-      <article class="experience-entry">
-        <div class="entry-heading">
-          <div>
-            <h3>SRDC Software Research Development Consultancy</h3>
-            <p class="entry-meta">Software development intern</p>
+          <p>Worked on the EU-funded STAGE project, developing explainability for clinical disease-risk predictions with SHAP and an LLM-based assistant. I also contributed HL7 FHIR R4 interfaces for patient data.</p>
+        </article>
+        <article class="experience-entry">
+          <div class="entry-heading">
+            <div>
+              <h3>SRDC Software Research Development Consultancy</h3>
+              <p class="entry-meta">Software development intern</p>
+            </div>
+            <span class="entry-date">Jun–Aug 2025</span>
           </div>
-          <span class="entry-date">Jun–Aug 2025</span>
-        </div>
-        <p>Developed and evaluated a supervised machine learning pipeline on biomedical data, and built full-stack software applications using Python, Java, Angular and PostgreSQL.</p>
-      </article>
-    </section>
+          <p>Developed and evaluated a supervised machine learning pipeline on biomedical data, and built full-stack software applications using Python, Java, Angular and PostgreSQL.</p>
+        </article>
+      </section>
 
-    <section id="education" class="section" aria-labelledby="education-title">
-      <h2 id="education-title" class="section-title">Education & honors</h2>
-      <div class="education-entry">
-        <div class="entry-heading">
-          <div>
-            <h3>Middle East Technical University (METU)</h3>
-            <p class="entry-meta">B.Sc. in Computer Engineering</p>
+      <section id="education" class="section" aria-labelledby="education-title">
+        <h2 id="education-title" class="section-title">Education & honors</h2>
+        <div class="education-entry">
+          <div class="entry-heading">
+            <div>
+              <h3>Middle East Technical University (METU)</h3>
+              <p class="entry-meta">B.Sc. in Computer Engineering</p>
+            </div>
+            <span class="entry-date">Expected June 2027</span>
           </div>
-          <span class="entry-date">Expected June 2027</span>
+          <p><strong>GPA 3.91/4.00.</strong> Ranked 5th among 144 third-year Computer Engineering students in spring 2026. I earned High Honor in all six completed regular semesters and a 4.00/4.00 semester GPA in three terms.</p>
         </div>
-        <p><strong>GPA 3.91/4.00.</strong> Ranked 5th among 144 third-year Computer Engineering students in spring 2026. I earned High Honor in all six completed regular semesters and a 4.00/4.00 semester GPA in three terms.</p>
-      </div>
-      <div class="honor-entry">
-        <h3>METU GELVAK Top-500 Merit Scholarship</h3>
-        <p>Awarded by the METU Development Foundation for ranking among the top 500 nationwide in Türkiye's university entrance examination. I ranked 305th in 2022.</p>
-        <span class="entry-date">2022–present</span>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© 2026 Ece Elçin Öztekin</p>
-      <a href="#about">Back to top <span aria-hidden="true">↑</span></a>
-    </div>
-  </footer>
+        <div class="honor-entry">
+          <h3>METU GELVAK Top-500 Merit Scholarship</h3>
+          <p>Awarded by the METU Development Foundation for ranking among the top 500 nationwide in Türkiye's university entrance examination. I ranked 305th in 2022.</p>
+          <span class="entry-date">2022–present</span>
+        </div>
+      </section>
+      <footer class="site-footer">
+        <p>© 2026 Ece Elçin Öztekin</p>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </footer>
+    </main>
+  </div>
 </body>
 </html>
