@@ -93,8 +93,9 @@ h3 { font-size: 17px; }
 .contribution { grid-column: 1 / -1; margin-top: 2px; }
 .contribution h4 { font-size: 14px; color: var(--text); margin-bottom: 6px; }
 .contribution p { font-size: 14px; }
-.advisor { color: var(--muted); font-size: 13px; margin-bottom: 0; }
-.contribution .advisor { font-size: 13px; }
+.advisor, .advisor-row { color: var(--muted); font-size: 13px; margin-bottom: 0; }
+.advisor-row { display: flex; flex-wrap: wrap; gap: 12px 36px; list-style: none; padding: 0; margin-top: 0; }
+.advisor-row a { display: block; font-size: 14px; font-weight: 600; }
 .experience-entry + .experience-entry, .honor-entry { border-top: 1px solid var(--line); padding-top: 18px; margin-top: 20px; }
 .research-entry p:last-child, .experience-entry p:last-child, .education-entry p:last-child, .honor-entry p:last-child { margin-bottom: 0; }
 .honor-entry h3 { font-size: 16px; margin-bottom: 6px; }
@@ -120,6 +121,11 @@ h3 { font-size: 17px; }
   .publication-figure { grid-row: 2; max-width: 350px; }
   .entry-heading { flex-wrap: wrap; gap: 4px; }
   .entry-date { padding-top: 0; }
+}
+
+@media (max-width: 600px) {
+  .advisor-row { flex-direction: column; gap: 5px; }
+  .advisor-row a { display: inline; margin-right: 8px; }
 }
 
 @media (max-width: 375px) {
