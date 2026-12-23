@@ -91,10 +91,10 @@ h3 { font-size: 17px; }
 .publication-status { color: var(--muted); font-size: 13px; line-height: 1.6; margin-bottom: 9px; }
 .paper-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; }
 .contribution { grid-column: 1 / -1; margin-top: 2px; }
-.contribution h4 { font-size: 14px; color: var(--text); margin-bottom: 6px; }
+.contribution h4, .research-entry h4 { font-size: 14px; color: var(--text); margin-bottom: 6px; }
 .contribution p { font-size: 14px; }
-.advisor, .advisor-row { color: var(--muted); font-size: 13px; margin-bottom: 0; }
-.advisor-row { display: flex; flex-wrap: wrap; gap: 12px 36px; list-style: none; padding: 0; margin-top: 0; }
+.research-entry h4 { margin-top: 13px; }
+.advisor-row { display: flex; flex-wrap: wrap; gap: 12px 36px; list-style: none; padding: 0; margin: 0; color: var(--muted); font-size: 13px; }
 .advisor-row a { display: block; font-size: 14px; font-weight: 600; }
 .experience-entry + .experience-entry, .honor-entry { border-top: 1px solid var(--line); padding-top: 18px; margin-top: 20px; }
 .research-entry p:last-child, .experience-entry p:last-child, .education-entry p:last-child, .honor-entry p:last-child { margin-bottom: 0; }
